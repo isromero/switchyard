@@ -311,6 +311,7 @@ Free allowances and prices change, so check each provider's page and set
 | [Jog](https://usejog.com/docs/runners) | Free minutes only while the account has prepaid credit. |
 | [Blacksmith](https://docs.blacksmith.sh/blacksmith-runners/overview) | GitHub organizations only. |
 | [Ubicloud](https://www.ubicloud.com/docs/github-actions-integration/runner-types) | Needs a credit card on file. |
+| [Zipline](https://zipline.fast/docs/sizes) | Linux x64 only. The free allowance is counted in vCPU-minutes. |
 | [Depot](https://depot.dev/docs/github-actions/runner-types) | |
 | [Namespace](https://namespace.so/docs/reference/github-actions/runner-configuration) | A label without a shape means 4 vCPU. |
 | [WarpBuild](https://www.warpbuild.com/docs/ci/cloud-runners) | |

@@ -88,6 +88,27 @@ providers:
       - { label: ubicloud-standard-8,     size: large,  multiplier: 4 }
       - { label: ubicloud-standard-2-arm, size: small,  arch: arm64, multiplier: 1 }
 
+  # https://zipline.fast/docs/sizes
+  # The free allowance is 12,000 vCPU-minutes: 6,000 minutes on 2 vCPU.
+  - name: zipline
+    enabled: false
+    free_minutes: 6000
+    price_per_minute: 0.002
+    runners:
+      - { label: zipline,       size: small,  multiplier: 1 }
+      - { label: zipline-4vcpu, size: medium, multiplier: 2 }
+      - { label: zipline-8vcpu, size: large,  multiplier: 4 }
+    count:
+      - { pattern: "zipline-2vcpu*",  multiplier: 1 }
+      - { pattern: "zipline-4vcpu*",  multiplier: 2 }
+      - { pattern: "zipline-8vcpu*",  multiplier: 4 }
+      - { pattern: "zipline-16vcpu*", multiplier: 8 }
+      - { pattern: "zipline-24vcpu*", multiplier: 12 }
+      - { pattern: "zipline-28vcpu*", multiplier: 14 }
+      - { pattern: "zipline-32vcpu*", multiplier: 16 }
+      - { pattern: "zipline-48vcpu*", multiplier: 24 }
+      - { pattern: "zipline-64vcpu*", multiplier: 32 }
+
   # https://depot.dev/docs/github-actions/runner-types
   - name: depot
     enabled: false
